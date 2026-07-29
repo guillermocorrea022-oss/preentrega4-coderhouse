@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "name": "Corte de pelo",
+    "description": "Corte de pelo clasico con tijera y maquina",
+    "duration": 30,
+    "price": 8000,
+    "category": "peluqueria",
+    "available": true
+  },
+  {
+    "id": "a1b2c3d4-0002-4000-8000-000000000002",
+    "name": "Coloracion completa",
+    "description": "Aplicacion de color en todo el cabello",
+    "duration": 90,
+    "price": 25000,
+    "category": "peluqueria",
+    "available": true
+  }
+]
